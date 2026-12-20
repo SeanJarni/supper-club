@@ -1,0 +1,16 @@
+{
+  "name": "Supper Club",
+  "short_name": "Supper Club",
+  "description": "Dinner plans, groceries and a recipe box",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#93456D",
+  "theme_color": "#93456D",
+  "icons": [
+    {"src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
