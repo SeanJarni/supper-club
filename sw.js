@@ -1,5 +1,5 @@
 // Supper Club service worker: keeps the app working offline. tools/build.py rewrites VERSION.
-const VERSION='52fa35f8c06d';
+const VERSION='7fea3fd54239';
 const CACHE='supperclub-'+VERSION;
 const FILES=['./','index.html','manifest.webmanifest','icons/icon-180.png','icons/icon-192.png','icons/icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.all(FILES.map(f=>fetch(f,{cache:'reload'}).then(r=>{if(!r.ok)throw new Error(f);return c.put(f,r)})))).then(()=>self.skipWaiting()))});
